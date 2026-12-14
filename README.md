@@ -1,36 +1,12 @@
-# </> Hello World 🎩 I'm wipeey
+## Kenzy L.
 
-A cybersecurity enthusiast willing to progress and improve in various domains. Currently practicing on platforms like TryHackMe and RootMe. Trying to avoid tutorial hell. Mr. Robot and Terry Davis fan.
+20yo French GNU/Linux enthusiast. Open source and free software for the win.
 
-IT Student. Learning C++, Java and Python. Still working on some scripts/softwares to be uploaded in order to share my progress to others. Not addicted to coffee yet.
+Ethics and principles matter more than what you build.
 
-Check out [my blog](https://wipeey.github.io/) !
+Check out [my blog](https://wipeey.github.io/)
 
----
+### Get in touch
 
-## 🧰 Toolbox 
-
-<img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-plain.svg" alt="C++" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" alt="Python" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" alt="Java" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" alt="Linux" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" alt="HTML5" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" alt="CSS3" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/photoshop/photoshop-original.svg" alt="Photoshop" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" alt="MySQL" width="50" height="50" /> 
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" alt="GIT" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/dotnetcore/dotnetcore-original.svg" alt="DotNet" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/debian/debian-original.svg" alt="Debian" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/archlinux/archlinux-original.svg" alt="Arch" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/raspberrypi/raspberrypi-original.svg" alt="RaspberryPI" width="50" height="50" /> <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-plain.svg" alt="Bash" width="50" height="50" />
-
----
-
-## 📊 Github Stats
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=180 align="center" src="https://github-readme-stats.vercel.app/api?username=wipeey&show_icons=true&theme=radical" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=180 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wipeey&theme=radical&exclude_repo=wipeey.github.io" />
-</a>
-
----
-
-## Get in touch
-
-Discord → sctwck
-
-X → @levraiwipeey
-
----
+[LinkedIn](https://www.linkedin.com/in/kenzy-laboyrie/)
 
